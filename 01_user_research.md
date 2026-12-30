@@ -10,10 +10,9 @@
 
 | ID | Role | Repetitive-Task Load | Prior AI Usage |
 | :--- | :--- | :--- | :--- |
-| **R1** | Student Org Leader / Event Coordinator | 30–60% of week | Yes |
-| **R2** | Student Org Leader / Placement Rep | 10–30% of week | Yes |
-| **R3** | Student Org Leader / Placement Rep | 10–30% of week | Yes |
-
+| **R1** | Event Coordinator | 30–60% of week | Yes |
+| **R2** | Student Organization Leader | 10–30% of week | Yes |
+| **R3** | Student Organization Leader | 10–30% of week | Yes |
 ---
 
 ## Key Friction Points & Voice of Customer
