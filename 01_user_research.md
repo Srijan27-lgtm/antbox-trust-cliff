@@ -43,8 +43,3 @@
 | **1** | **Users want full, hands-off automation.** We believed the ultimate goal was for the AI to execute tasks (like refunds) entirely without human intervention. | R1 & R2 explicitly asked for an **audit log**; R3 insisted on **cross-checking sources** before acting. Users want control, not blind automation. | **Pivot:** The prototype will NOT feature blind auto-approve. Instead, it will feature **inline citations + a one-click override + a persistent audit log** so users can verify quickly. |
 | **2** | **Users will tolerate a setup learning curve** for a powerful AI if it eventually saves time. | R3 stated they would abandon the tool by Week 3 if it *"wasted more time than it saved"* during the initial setup or simple instructions. | **Pivot:** Established a hard product constraint: **Day-1 first useful result must take < 2 minutes.** Complex custom rule-building is cut from the MVP. |
 
----
-
-## Supporting Evidence
-*   Full response distribution and demographic breakdown: `/assets/survey_summary.png`
-*   Anonymized raw text responses: `/assets/survey_raw_quotes.png`
