@@ -24,7 +24,7 @@ We deliberately cut these four attractive features to protect the 4-week timelin
 | **Multi-Language Support** | **Effort.** Out of scope for a 2-engineer sprint. We are optimizing for the primary language of the policy documents first. |
 
 ## 4. AI Failure Matrix
-How the product handles the 4 critical failure situations. Examples are adapted to the Customer Support Team Lead persona.
+How the product handles the 6 critical failure situations. Examples are adapted to the Customer Support Team Lead persona.
 
 | Situation & Example | UX Pattern | Exact Microcopy | Fallback | Feedback Signal Captured |
 | :--- | :--- | :--- | :--- | :--- |
@@ -32,3 +32,5 @@ How the product handles the 4 critical failure situations. Examples are adapted 
 | **Sources conflict**<br>*(e.g., Two policy versions give different refund windows)* | Side-by-side comparison view with a "Resolve Conflict" toggle. | "Policy conflict detected: v1 says 48h, v2 says 72h. Which applies?" | Flag for Lead to manually select the correct policy. | `policy_conflict_rate` |
 | **User overrides the AI**<br>*(e.g., The lead rejects the suggested escalation or refund amount)* | Modal pop-up requiring a brief reason before executing the override. | "Override recorded. Help us learn: why did you change this?" | Execute the user's manual input and log it to the audit trail. | `override_rate` |
 | **High-stakes action that can't be undone**<br>*(e.g., Issuing a refund above $500, or approving a policy exception)* | Hard stop UI with a secondary approval gate. | "High-value action. Requires manager approval to proceed." | Route the ticket to the manager's approval queue. | `high_stakes_override_rate` |
+| **Response slower than 8 seconds**<br>*(e.g., The AI is analyzing a 50-page vendor contract and the lead is waiting)* | Progress indicator with estimated time + "Notify me when done" option. | "This is a complex document. It will take about 45 seconds to analyze. We'll notify you when it's ready." | Allow the user to queue it and continue working on other tickets. | `slow_response_rate`, `time_to_first_token` |
+| **Missing data**<br>*(e.g., The refund request lacks a transaction ID or order number)* | Inline form with highlighted missing fields. | "I need a transaction ID to process this refund. Please paste it here." | Pause the AI workflow and wait for user input. | `missing_data_rate` |
