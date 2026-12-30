@@ -22,3 +22,22 @@ The brief states 68% of beta teams stop using the tool by Week 3. That is the ch
 
 ## Why This Kills the Cliff
 Activation attacks "value comes too slowly", the North Star attacks "nobody knows when to check", and Week-3 retention is the direct counter to the 68% churn number. The two guardrails stop the "one confident mistake" failure: a rising override rate means the model is miscalibrated, and a silent error above 2% triggers an immediate rollback to Shadow Mode regardless of the other metrics.
+
+## Staged Rollout Plan (Stretch)
+
+We will not launch all features to all users at once. We use a staged rollout to contain the blast radius of AI errors.
+
+### Stage 1: Shadow Mode (Weeks 1-2)
+- **Hypothesis:** The AI can correctly identify the policy and suggest an action, but its confidence calibration is unknown.
+- **Action:** The AI processes all incoming tickets in the background. Leads see the suggestion but must execute the action manually.
+- **Sample-size logic:** We need a minimum of 200 tickets to reach statistical significance for our 92% precision threshold (margin of error ±5%). At ~15 tickets/day, this takes 2 weeks.
+
+### Stage 2: Assisted Review (Weeks 3-4)
+- **Hypothesis:** Once confidence calibration is proven in Shadow Mode, pre-filling the action will reduce handling time without increasing silent errors.
+- **Action:** The AI pre-fills the refund/escalation form. The lead reviews and clicks "Approve" or "Override".
+- **Sample-size logic:** 100 tickets processed. If the silent error rate remains < 2%, we proceed to Stage 3.
+
+### Stage 3: Selective Auto-Approve (Week 5+)
+- **Hypothesis:** For low-stakes, high-confidence tickets, human review is a bottleneck, not a safety net.
+- **Action:** The AI automatically executes refunds under $20 if confidence is > 98%. All other tickets remain in Assisted Review.
+- **Sample-size logic:** 500 auto-approved tickets. If the override rate for these auto-approved tickets exceeds 1%, we immediately revert to Stage 2.
