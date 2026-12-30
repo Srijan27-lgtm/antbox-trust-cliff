@@ -11,7 +11,7 @@ if 'audit_log' not in st.session_state:
     st.session_state.audit_log = []
 
 st.title("AntBox Copilot - Internal Demo")
-st.caption("Build for the Week-3 Trust Cliff problem. Mocked AI logic for the 4 required flows.")
+st.caption("Build for the Week-3 Trust Cliff problem. Mocked AI logic for the core trust flows.")
 
 # Sidebar nav
 page = st.sidebar.selectbox("Go to:", [
