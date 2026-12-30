@@ -8,7 +8,7 @@
 
 | File | Part | Content |
 | :--- | :--- | :--- |
-| [01_user_research.md](./01_user_research.md) | A · User Research | 3 in-depth written interviews with verbatim quotes, pain points, and 2 invalidated assumptions. |
+| [01_user_research.md](./01_user_research.md) | A · User Research | 3 in-depth written interviews. Verbatim quotes (raw, typos included), pain points, and 2 invalidated assumptions. |
 | [02_competitive_teardown.md](./02_competitive_teardown.md) | B · Competitive Teardown | Friction analysis of 3 real tools (ChatGPT, Gemini, Notion AI) on realistic tasks, with screenshots of the exact trust-breaking moment. |
 | [03_prd_and_strategy.md](./03_prd_and_strategy.md) | C · PRD & Strategy | 3-feature sprint scope, 4-item anti-roadmap, and a 6-case AI failure matrix. |
 | [05_metrics_and_experiment.md](./05_metrics_and_experiment.md) | E · Metrics & Experiment | North Star, activation, retention, 2 guardrails, the ship-or-kill rule, and a 3-stage rollout plan. |
@@ -23,13 +23,13 @@
 3. **Low-Confidence / Override** — a v1-vs-v2 conflict that forces a typed reason to override.
 4. **Audit Log** — approvals and overrides appear here, proving the correction updates the log.
 
-> The audit log is session-scoped, so a fresh incognito tab opens empty by design. Run flows 2 and 3 first, then open flow 4 to watch entries populate live. A static capture of a populated log is shown below.
+> Heads up: the audit log is session-scoped, so a fresh incognito tab opens empty on purpose. Run flows 2 and 3 first, then open flow 4 and watch the rows populate live. A static capture of a populated log is below.
 
 ![Audit log after approvals and overrides](assets/prototype_audit_log.png)
 
 ## Scope Decision
 
-`04_usability_and_iteration.md` was deliberately not built. With a fixed 4-week / 2-engineer budget, the three stretch items that reinforce the core trust thesis (a third competitor, two extra failure cases, and the staged rollout) were prioritised over a usability round. The trade-off is documented in the anti-roadmap.
+`04_usability_and_iteration.md` was deliberately not built. With a fixed 4-week / 2-engineer budget I chose the three stretch items that reinforce the core trust thesis — a third competitor, two extra failure cases, and the staged rollout — over a usability round. The anti-roadmap in `03` covers the *product* cuts (auto-approve, rule builder, routing, multi-language); this paragraph covers the *process* cut. Both are trade-offs I can defend live.
 
 ## Evidence
 
