@@ -27,4 +27,4 @@ To verify the prototype, navigate the sidebar and click through these flows in o
 ![Audit log after an approve and an override](assets/prototype_audit_log.png)
 
 ## Evidence
-All raw screenshots, survey summaries, and prototype captures are stored in the `/assets` directory.
+All raw screenshots and prototype captures are stored in the `/assets` directory.
